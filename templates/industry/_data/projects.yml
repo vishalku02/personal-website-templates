@@ -1,0 +1,15 @@
+# One block per project. Delete the examples and add your own.
+- name: "Project One"
+  blurb: "A short, punchy description of what it does and why it matters."
+  tags: ["Python", "ML"]
+  link: "#"          # GitHub repo, demo, or write-up
+
+- name: "Project Two"
+  blurb: "Another one-liner. Focus on impact or the interesting technical bit."
+  tags: ["React", "TypeScript"]
+  link: "#"
+
+- name: "Project Three"
+  blurb: "What you built, who used it, what you learned."
+  tags: ["Go"]
+  link: "#"

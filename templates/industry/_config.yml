@@ -1,0 +1,18 @@
+# ---- EDIT THESE ----
+title: Your Name
+headline: Engineer · Builder · [your thing]
+blurb: >
+  One or two sentences that say what you build and what you're looking for.
+email: you@stanford.edu
+github: yourusername
+linkedin: yourusername
+resume: assets/resume.pdf   # drop your resume here, or delete this line
+
+skills:
+  - Python
+  - React
+  - Machine Learning
+  - Distributed Systems
+
+# ---- Leave the rest alone ----
+markdown: kramdown

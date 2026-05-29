@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>{{ site.title }}</h1>
+      <p class="headline">{{ site.headline }}</p>
+      <p class="blurb">{{ site.blurb }}</p>
+      <nav class="links">
+        {% if site.email %}<a href="mailto:{{ site.email }}">Email</a>{% endif %}
+        {% if site.github %}<a href="https://github.com/{{ site.github }}">GitHub</a>{% endif %}
+        {% if site.linkedin %}<a href="https://linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>{% endif %}
+        {% if site.resume %}<a href="{{ site.resume | relative_url }}">Resume</a>{% endif %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {% if site.skills %}
+    <section>
+      <h2>Skills</h2>
+      <ul class="skills">
+        {% for s in site.skills %}<li>{{ s }}</li>{% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <section>
+      <h2>Projects</h2>
+      <div class="grid">
+        {% for p in site.data.projects %}
+        <a class="card" href="{{ p.link }}">
+          <h3>{{ p.name }}</h3>
+          <p>{{ p.blurb }}</p>
+          <div class="tags">
+            {% for t in p.tags %}<span>{{ t }}</span>{% endfor %}
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.title }}. Built with Jekyll on GitHub Pages.</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Add one block per paper. Newest first. Delete the examples.
+- title: "Title of your paper goes here"
+  authors: "<strong>Your Name</strong>, A. Coauthor, B. Coauthor"
+  venue: "Conference / Journal, 2026"
+  links:
+    - { text: "PDF", url: "#" }
+    - { text: "Code", url: "#" }
+    - { text: "arXiv", url: "#" }
+
+- title: "An earlier paper"
+  authors: "C. Coauthor, <strong>Your Name</strong>"
+  venue: "Workshop, 2025"
+  links:
+    - { text: "PDF", url: "#" }

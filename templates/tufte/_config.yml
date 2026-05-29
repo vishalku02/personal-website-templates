@@ -1,0 +1,7 @@
+# ---- EDIT THESE ----
+title: Your Name
+subtitle: A personal site in the Tufte style
+email: you@stanford.edu
+github: yourusername
+# ---- Leave the rest alone ----
+markdown: kramdown
