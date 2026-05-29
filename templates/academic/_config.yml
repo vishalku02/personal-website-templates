@@ -4,7 +4,7 @@ role: PhD Student, Department · University   # shown under your name
 email: you@stanford.edu
 bio: >
   One short paragraph. Who you are, what you research, and what you
-  care about. Plain text — no need for fancy formatting here.
+  care about. Plain text --- no need for fancy formatting here.
 github: yourusername
 scholar:            # Google Scholar URL
 twitter:

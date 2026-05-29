@@ -1,0 +1,126 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+% {-}{-}{-}- Tufte-esque setup {-}{-}{-}-
+\usefonttheme{serif}
+\usepackage[T1]{fontenc}
+\usepackage[osf]{mathpazo}   % Palatino with old-style figures (ET Book stand-in)
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{xcolor}
+\usepackage{ragged2e}
+
+\definecolor{ink}{HTML}{1F2228}
+\definecolor{cardinal}{HTML}{8C1515}
+\definecolor{muted}{HTML}{6B7280}
+\definecolor{faint}{HTML}{9AA0A8}
+
+% Clean, chrome-free frames
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{}
+\setbeamertemplate{headline}{}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamercolor{itemize item}{fg=cardinal}
+\setbeamercolor{enumerate item}{fg=cardinal}
+\setbeamerfont{frametitle}{series=\bfseries}
+\setbeamersize{text margin left=1.4cm,text margin right=1.4cm}
+\linespread{1.06}
+\hypersetup{colorlinks=true,urlcolor=cardinal}
+
+% Frame title: large, left, with breathing room
+\setbeamertemplate{frametitle}{%
+  \vspace*{0.7cm}%
+  {\usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}\fontsize{26}{30}\selectfont\insertframetitle\par}%
+  \vspace*{0.45cm}%
+}
+
+% Small cardinal square bullets
+\setbeamertemplate{itemize item}{\raisebox{0.18ex}{\textcolor{cardinal}{\rule{1.05ex}{1.05ex}}}}
+\setlength{\parskip}{0pt}
+
+\newcommand{\rulemark}{{\color{cardinal}\rule[0.4ex]{1.7em}{1.6pt}}}
+
+\begin{document}
+\justifying\RaggedRight
+
+% ===== 1 · Blank opener =====
+\begin{frame}[plain]
+  \note{Opener {-}{-}{-} nothing on screen on purpose. Welcome them, then set up the reflection in a sentence: paper only, no screens, this is just for you. Advance to the prompts when you're ready.}
+\end{frame}
+
+% ===== 2 · Reflect (prompts reveal one at a time) =====
+\begin{frame}{Questions}
+  {\color{muted}No screens. None of this is for anyone but you.}
+  \vspace*{0.95cm}
+  \begin{itemize}\setlength\itemsep{1.05em}
+    \item What have you been working on or thinking about lately?
+    \item What are some things that you're proud of? Feel free to include a mix from your professional and personal life.
+    \item What do you think those things say about you, and what you care about?
+    \item If a stranger came up to you today, how would you introduce yourself?
+  \end{itemize}
+  \note{Reveal one at a time (press to advance). Ground them in now: about two minutes on the first, just write. Then the proud-of list {-}{-}{-} stress it doesn't have to be the thing they're most proud of, just anything that comes to mind; a brain-dump. Then what that list says about them. Then the stranger intro as the synthesis.}
+\end{frame}
+
+% ===== 3 · The why (blank) =====
+\begin{frame}[plain]
+  \note{Stay here. The screen is intentionally blank. This is your story {-}{-}{-} the bar, the space they feel between who they just wrote down and what's findable about them online. No label, no LinkedIn on screen. Let it breathe.}
+\end{frame}
+
+% ===== 4 · The turn =====
+{\setbeamertemplate{frametitle}{}
+\begin{frame}
+  \vspace*{2.9cm}
+  {\fontsize{27}{33}\selectfont\itshape How should we represent ourselves on the Internet?}
+  \note{A question for them to sit with as you turn from the feeling to the doing. Let it linger {-}{-}{-} they answer it in their heads, then you move into the how.}
+\end{frame}}
+
+% ===== Templates =====
+\begin{frame}[t]{Templates}
+  \vspace*{1.2cm}
+  {\color{muted}Browse them live:}\par
+  \vspace*{0.5cm}
+  {\color{cardinal}\texttt{vishalku02.github.io/personal-website-templates/previews/}}
+  \note{Navigate to the live previews and click through each one {-}{-}{-} a quick look at the four.}
+\end{frame}
+
+% ===== Create a repo =====
+\begin{frame}{Create a repo}
+  Name the repository for your own site exactly this:
+  \vspace*{0.6cm}
+  \begin{center}
+    {\ttfamily\bfseries\color{cardinal}\fontsize{24}{28}\selectfont YOUR-USERNAME.github.io}
+  \end{center}
+  \vspace*{0.5cm}
+  {\small\color{muted}e.g.\ \texttt{jane-doe} \;$\rightarrow$\; repo \texttt{jane-doe.github.io}}
+\end{frame}
+
+% ===== Clone the repo (links) =====
+\begin{frame}[t]{Clone the repo}
+  \vspace*{0.9cm}
+  {\large\texttt{github.com/vishalku02/personal-website-templates}}
+  \vspace*{0.6cm}
+
+  {\itshape\color{muted}The step-by-step README is in the repo.}
+  \vspace*{0.95cm}
+
+  {\footnotesize\color{cardinal}\textsc{Live previews}}\par
+  \vspace*{0.15cm}
+  {\large\texttt{vishalku02.github.io/personal-website-templates/previews/}}
+  \note{Point them to the repo and the live previews; the README has the full walkthrough.}
+\end{frame}
+
+% ===== Quick start =====
+\begin{frame}{Quick start}
+  {\color{muted}You already wrote the hard part on paper.}
+  \vspace*{0.55cm}
+  \begin{enumerate}\setlength\itemsep{0.6em}
+    \item Clone the repo.
+    \item Pick a template to start from.
+    \item Fill in your content, leaning on your reflection for inspiration.
+    \item Settings $\rightarrow$ Pages $\rightarrow$ branch \texttt{main}.
+  \end{enumerate}
+  \vspace*{0.6cm}
+  {\itshape\color{muted}Feel free to use a coding agent (Claude, Cursor, VS Code).}
+  \note{Last slide. Let them get to work, and land your send-off in your own voice.}
+\end{frame}
+
+\end{document}

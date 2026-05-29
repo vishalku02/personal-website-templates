@@ -14,8 +14,8 @@ Right now I'm working on [a thing], and previously I [did a thing].
 
 ## Writing & work
 
-- [Project or paper title](#) — one line on what it is
-- [Another thing](#) — one line on what it is
+- [Project or paper title](#) --- one line on what it is
+- [Another thing](#) --- one line on what it is
 
 ## Get in touch
 
